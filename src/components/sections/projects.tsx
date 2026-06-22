@@ -117,7 +117,7 @@ export function Projects() {
         <SectionHeading
           eyebrow="Projects"
           title="Case Studies in Data"
-          description="Hands-on training projects transformed into full analyst case studies — problem, process, and impact."
+          description="Hands-on training projects transformed into full analyst case studies - problem, process, and impact."
         />
 
         <div className="grid gap-8 lg:grid-cols-2">

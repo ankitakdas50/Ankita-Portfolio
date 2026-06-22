@@ -94,7 +94,7 @@ export function Hero() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="mt-6 max-w-xl text-balance text-base text-slate-400 sm:text-lg"
           >
-            Aspiring Data Analyst skilled in SQL, Power BI, and Advanced Excel — turning raw,
+            Aspiring Data Analyst skilled in SQL, Power BI, and Advanced Excel - turning raw,
             messy datasets into clear dashboards and decisions stakeholders can act on.
           </motion.p>
 

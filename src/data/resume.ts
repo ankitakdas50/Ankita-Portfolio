@@ -226,7 +226,7 @@ export const certifications = [
     title: "Data Analytics Training",
     issuer: "Besant Technologies, Bengaluru",
     description:
-      "Modules covered: Advanced Excel, SQL, Power BI — with applied exercises in data cleaning, querying, and dashboard building.",
+      "Modules covered: Advanced Excel, SQL, Power BI - with applied exercises in data cleaning, querying, and dashboard building.",
     link: "#",
   },
 ];

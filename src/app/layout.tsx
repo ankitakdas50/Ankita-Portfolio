@@ -1,22 +1,11 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { SmoothScroll } from "@/components/providers/smooth-scroll";
 import { CustomCursor } from "@/components/cursor/custom-cursor";
 import { personal } from "@/data/resume";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 const siteUrl = "https://ankita-das-portfolio.vercel.app";
-const title = "Ankita Das | Data Analyst Portfolio — SQL, Power BI, Advanced Excel";
+const title = "Ankita Das | Data Analyst Portfolio - SQL, Power BI, Advanced Excel";
 const description =
   "Portfolio of Ankita Das, an aspiring Data Analyst skilled in SQL, Power BI, and Advanced Excel. Explore data analytics projects, dashboards, and business intelligence case studies.";
 
@@ -60,10 +49,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className="h-full antialiased">
       <body className="min-h-full flex flex-col bg-[#0b1020] text-slate-100">
         <SmoothScroll>
           <CustomCursor />
