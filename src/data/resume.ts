@@ -1,3 +1,5 @@
+import { basePath } from "@/lib/site";
+
 export const personal = {
   name: "Ankita Das",
   title: "Aspiring Data Analyst",
@@ -6,8 +8,8 @@ export const personal = {
   phone: "+91 8260025690",
   email: "ankitakds5@gmail.com",
   linkedin: "https://linkedin.com/in/ankita-das",
-  github: "https://github.com/ankita-das",
-  resumeFile: "/Ankita_Das_Data_Analyst_Resume.pdf",
+  github: "https://github.com/ankitakdas50",
+  resumeFile: `${basePath}/Ankita_Das_Data_Analyst_Resume.pdf`,
 };
 
 export const summary =

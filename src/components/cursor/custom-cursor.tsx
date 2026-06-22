@@ -43,7 +43,7 @@ export function CustomCursor() {
       style={{ x: springX, y: springY }}
       animate={{
         scale: isPointer ? 1.8 : 1,
-        backgroundColor: isPointer ? "rgba(6,182,212,0.4)" : "transparent",
+        backgroundColor: isPointer ? "rgba(6,182,212,0.4)" : "rgba(6,182,212,0)",
       }}
       transition={{ duration: 0.2 }}
     />
